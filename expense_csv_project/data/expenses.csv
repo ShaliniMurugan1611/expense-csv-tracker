@@ -1,0 +1,21 @@
+date,category,description,amount
+2025-03-01,Food,Groceries,42.5
+2025-03-02,Transport,Bus pass,18.0
+2025-03-03,Food,Lunch,12.75
+2025-03-04,Utilities,Electricity bill,55.2
+2025-03-05,Entertainment,Movie ticket,14.0
+2025-03-07,Food,Dinner,26.4
+2025-03-08,Shopping,Notebook and pens,9.8
+2025-03-09,Transport,Taxi ride,16.5
+2025-03-10,Health,Pharmacy,21.3
+2025-03-12,Food,Weekly groceries,63.25
+2025-03-14,Utilities,Internet bill,30.0
+2025-03-16,Entertainment,Museum entry,11.0
+2025-03-18,Shopping,T-shirt,19.99
+2025-03-20,Transport,Train ticket,24.5
+2025-03-22,Food,Coffee and snacks,8.6
+2025-03-24,Health,Doctor visit,35.0
+2025-03-26,Shopping,Backpack,48.75
+2025-03-28,Food,Dinner with friends,32.0
+2025-04-02,Transport,Monthly metro card,22.0
+2025-04-04,Utilities,Water bill,15.5
